@@ -1,4 +1,5 @@
-### 1. Arguments对象：非箭头函数内部对应参数值的实参列表，是内置局部变量，类数组对象（Array-like）。
+### 1. Arguments对象
+- 非箭头函数内部对应参数值的实参列表，是内置局部变量，类数组对象（Array-like）。
 ```
 function test(a, b, c) {
   console.log(arguments);
@@ -12,7 +13,7 @@ function test(a, b, c) {
 - 从0开始的属性下标
 - 没有数组的内置方法（build-in methods）-------- 内部方法（internal method）：我们没法调用的内部底层方法
 
-### 3. arguments
+### 3. arguments和参数的共享关系
 - 形参、实参默认情况下会有共享关系
 ```
 function test(a) {
